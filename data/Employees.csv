@@ -1,0 +1,7 @@
+type,id,name,email,role,domain,salary,extra
+FULL-TIME,100000,Shashi,shashi.gowda@capgemini.com,Manager,Java,280000,1000
+FULL-TIME,100001,Argyle,argyle@capgemini.com,Software Engineer,Java,28000,1000
+FULL-TIME,100002,Billy,billy@capgemini.com,Senior Software Engineer,Java,48000,1000
+FULL-TIME,100003,Crissy,crissy@capgemini.com,Software Engineer,Java,28000,1000
+FULL-TIME,100004,Dustin,dustin@capgemini.com,Consultant,Java,80000,1000
+FULL-TIME,100005,Eddie,eddie@capgemini.com,Senior Consultant,Java,180000,1000

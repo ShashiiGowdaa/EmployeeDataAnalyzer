@@ -1,0 +1,18 @@
+=== Employee Analytics Report ===
+Total employees: 6
+Total payroll: 708400.00
+Highest paid: Shashi (Manager) - 308000.00
+
+Employees per department:
+ - Senior Software Engineer: 1
+ - Senior Consultant: 1
+ - Software Engineer: 2
+ - Consultant: 1
+ - Manager: 1
+
+Average salary per department:
+ - Senior Software Engineer: 52800.00
+ - Senior Consultant: 198000.00
+ - Software Engineer: 30800.00
+ - Consultant: 88000.00
+ - Manager: 308000.00
